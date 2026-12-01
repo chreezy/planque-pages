@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https:; base-uri 'none'; form-action 'none'">
+<title>La Planque : confirmation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="marque" href="index.html">La Planque</a>
+  <nav aria-label="Pages légales">
+    <a href="index.html">Accueil</a>
+    <a href="confidentialite.html">Confidentialité</a>
+    <a href="suppression-compte.html">Supprimer mon compte</a>
+    <a href="retrait.html">Demande de retrait</a>
+    <a href="non-officiel.html">Mention légale</a>
+  </nav>
+</header>
+<main>
+  <h1>Confirmer ma demande</h1>
+  <div class="surface">
+    <p>Tu arrives ici depuis le lien reçu par e-mail. Appuie sur le bouton pour confirmer ta demande (retrait de contenu ou suppression de compte). Une suppression de compte est définitive.</p>
+    <button type="button" id="confirmer">Confirmer ma demande</button>
+    <p class="statut" id="resultat" role="status" aria-live="polite" hidden></p>
+  </div>
+  <p>Tu n'es pas à l'origine de cette demande ? Ferme simplement cette page : rien ne sera confirmé.</p>
+</main>
+<footer>
+  <p class="mention">Application non officielle, sans lien avec Rockstar Games ni Take-Two Interactive. Grand Theft Auto est une marque de Take-Two Interactive.</p>
+</footer>
+<script src="config.js"></script>
+<script src="confirmation.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https:; base-uri 'none'; form-action 'none'">
+<title>La Planque : supprimer mon compte</title>
+<meta name="description" content="Demander la suppression de ton compte La Planque et de tes données.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="marque" href="index.html">La Planque</a>
+  <nav aria-label="Pages légales">
+    <a href="index.html">Accueil</a>
+    <a href="confidentialite.html">Confidentialité</a>
+    <a href="suppression-compte.html" aria-current="page">Supprimer mon compte</a>
+    <a href="retrait.html">Demande de retrait</a>
+    <a href="non-officiel.html">Mention légale</a>
+  </nav>
+</header>
+<main>
+  <h1>Supprimer mon compte</h1>
+  <div class="surface">
+    <h2>Depuis l'application (immédiat)</h2>
+    <p>Ouvre Profil, puis Supprimer mon compte, et choisis ce que deviennent tes contributions.</p>
+  </div>
+  <div class="surface">
+    <h2>Depuis cette page</h2>
+    <p>Si tu n'as plus accès à l'application, indique l'adresse e-mail de ton compte. Si un compte existe, tu reçois à cette adresse un lien de confirmation valable 48 heures ; dès que tu confirmes, le compte est supprimé.</p>
+    <form data-table="demande_suppression" data-succes="Demande reçue. Si un compte existe pour cette adresse, tu recevras un lien de confirmation par e-mail.">
+      <label>Adresse e-mail du compte
+        <input type="email" name="email" required autocomplete="email" maxlength="254">
+      </label>
+      <label>Que deviennent mes contributions ?
+        <select name="choix" required>
+          <option value="anonymiser">Les conserver de façon anonyme (mon pseudo disparaît)</option>
+          <option value="supprimer">Les supprimer aussi (fiches, lieux, commentaires, votes)</option>
+        </select>
+        <span class="aide">Dans les deux cas, ton e-mail et tes données personnelles sont effacés.</span>
+      </label>
+      <button type="submit">Envoyer ma demande</button>
+      <p class="statut" role="status" aria-live="polite" hidden></p>
+    </form>
+  </div>
+  <h2>Ce qui est effacé</h2>
+  <ul>
+    <li>Adresse e-mail, identifiants de connexion, réglages, progression synchronisée, abonnements aux alertes.</li>
+    <li>Selon ton choix : tes contributions sont supprimées, ou conservées sans aucun lien avec toi.</li>
+    <li>Peuvent être conservés le temps nécessaire à nos obligations légales : journaux de modération et demandes de retrait.</li>
+  </ul>
+  <p>Détails : <a href="confidentialite.html">politique de confidentialité</a>. Contact : <a class="a-renseigner" data-config="CONTACT_EMAIL" href="#">à renseigner</a>.</p>
+</main>
+<footer>
+  <p class="mention">Application non officielle, sans lien avec Rockstar Games ni Take-Two Interactive. Grand Theft Auto est une marque de Take-Two Interactive.</p>
+</footer>
+<script src="config.js"></script>
+<script src="formulaire.js"></script>
+</body>
+</html>

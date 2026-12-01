@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https:; base-uri 'none'; form-action 'none'">
+<title>La Planque : demande de retrait</title>
+<meta name="description" content="Formulaire de retrait de contenu pour les ayants droit.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="marque" href="index.html">La Planque</a>
+  <nav aria-label="Pages légales">
+    <a href="index.html">Accueil</a>
+    <a href="confidentialite.html">Confidentialité</a>
+    <a href="suppression-compte.html">Supprimer mon compte</a>
+    <a href="retrait.html" aria-current="page">Demande de retrait</a>
+    <a href="non-officiel.html">Mention légale</a>
+  </nav>
+</header>
+<main>
+  <h1>Demande de retrait de contenu</h1>
+  <p>Tu es titulaire de droits (ou son représentant) et un contenu de La Planque te pose problème ? Remplis ce formulaire. <strong>Le contenu visé est masqué automatiquement dès l'envoi</strong>, sans attendre de réponse. Tu reçois un e-mail : confirme la demande sous 72 heures, sinon le contenu est rétabli.</p>
+  <div class="surface">
+    <form data-table="takedown_request" data-succes="Demande reçue. Si le lien était reconnu, le contenu est déjà masqué. Confirme la demande avec le lien envoyé à l'adresse indiquée.">
+      <label>Ton nom (ou celui de l'organisation)
+        <input type="text" name="demandeur_nom" required minlength="2" maxlength="200" autocomplete="name">
+      </label>
+      <label>Adresse e-mail de réponse
+        <input type="email" name="demandeur_email" required maxlength="254" autocomplete="email">
+      </label>
+      <label>Ta qualité
+        <input type="text" name="qualite" maxlength="200" placeholder="ex. titulaire des droits, mandataire">
+      </label>
+      <label>Lien du contenu dans l'application
+        <input type="text" name="cible_url" maxlength="500" placeholder="lien partagé depuis l'application (Partager la fiche)">
+        <span class="aide">Dans l'application, ouvre la fiche ou le lieu puis Partager, et colle le lien ici. Il contient l'identifiant qui permet le masquage immédiat. Sans lien, décris précisément le contenu ci-dessous : nous le traiterons à la main.</span>
+      </label>
+      <label>Description de la demande
+        <textarea name="description" required minlength="10" maxlength="4000" rows="6" placeholder="Quel contenu, quel droit est concerné, et ce que tu demandes."></textarea>
+      </label>
+      <label class="case"><input type="checkbox" required> J'atteste que les informations fournies sont exactes et que j'agis en qualité de titulaire de droits ou de son représentant.</label>
+      <button type="submit">Envoyer la demande</button>
+      <p class="statut" role="status" aria-live="polite" hidden></p>
+    </form>
+  </div>
+  <p>Contact direct : <a class="a-renseigner" data-config="CONTACT_EMAIL" href="#">à renseigner</a>. Une erreur est possible : un contenu masqué à tort peut être rétabli après examen juridique.</p>
+</main>
+<footer>
+  <p class="mention">Application non officielle, sans lien avec Rockstar Games ni Take-Two Interactive. Grand Theft Auto est une marque de Take-Two Interactive.</p>
+</footer>
+<script src="config.js"></script>
+<script src="formulaire.js"></script>
+</body>
+</html>
